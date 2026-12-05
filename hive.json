@@ -1,8 +1,8 @@
 {
- "updated": 1796439356,
+ "updated": 1796462243,
  "players": 64,
- "summaries": 980,
- "matchRecords": 8807,
+ "summaries": 981,
+ "matchRecords": 8808,
  "dropped": 189,
  "kinds": {
   "PrincessBubblegum": {
@@ -278,20 +278,20 @@
    "matches": 465
   },
   "Finn": {
-   "share": 0.589,
-   "matches": 195
+   "share": 0.592,
+   "matches": 196
   },
   "BMO": {
    "share": 0.03,
-   "matches": 747
+   "matches": 748
   },
   "Jake": {
    "share": 0.092,
-   "matches": 48
+   "matches": 49
   },
   "FlamePrincess": {
-   "share": 0.053,
-   "matches": 356
+   "share": 0.052,
+   "matches": 357
   },
   "AdultFinn": {
    "share": 0.076,
@@ -562,8 +562,8 @@
    "medSec": 229
   },
   "st:1": {
-   "runs": 3621,
-   "wins": 3621,
+   "runs": 3622,
+   "wins": 3622,
    "winRate": 1.0,
    "medSec": 45
   },
@@ -4271,6 +4271,13 @@
     "n": 511
    },
    {
+    "kind": "Finn",
+    "x": -124,
+    "z": -48,
+    "share": 0.525,
+    "n": 4
+   },
+   {
     "kind": "HalfMonsterDemon",
     "x": -120,
     "z": -44,
@@ -4299,13 +4306,6 @@
     "n": 32
    },
    {
-    "kind": "Finn",
-    "x": -124,
-    "z": -48,
-    "share": 0.557,
-    "n": 3
-   },
-   {
     "kind": "VampireKingCloud",
     "x": -72,
     "z": 16,
@@ -4328,10 +4328,10 @@
    },
    {
     "kind": "Finn",
-    "x": -120,
-    "z": -48,
-    "share": 0.482,
-    "n": 3
+    "x": -116,
+    "z": -44,
+    "share": 0.293,
+    "n": 7
    }
   ],
   "st:33": [
